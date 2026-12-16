@@ -1,0 +1,57 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,bm,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots,fillbetween}
+\setlength{\textwidth}{31pc}
+\setlength{\linewidth}{31pc}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Acal}{\mathcal A}
+\newcommand{\Ccal}{\mathcal C}
+\newcommand{\Rcal}{\mathcal R}
+\newcommand{\Bcal}{\mathcal B}
+\newcommand{\Scal}{\mathcal S}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\range}{\operatorname{range}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\orth}{\operatorname{orth}}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\vect}[1]{\bm{#1}}
+\newcommand{\transpose}{\mathsf T}
+\newcommand{\adjoint}{\dagger}
+\newcommand{\eps}{\varepsilon}
+\definecolor{plotblue}{HTML}{245D9C}
+\definecolor{plotorange}{HTML}{BB5C20}
+\definecolor{plotgreen}{HTML}{327F61}
+\pgfplotsset{every axis/.append style={
+  tick label style={font=\small},label style={font=\small},
+  legend style={font=\small,draw=none,fill=white},
+  axis line style={black!60},grid=major,grid style={black!10},
+  line width=.7pt}}
+
+
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=.9\linewidth,height=6.4cm,
+ xlabel={Spectral variable $\lambda$},ylabel={Response},
+ xmin=0,xmax=3,legend style={at={(.5,1.03)},anchor=south,legend columns=2,/tikz/every even column/.append style={column sep=9pt}},
+ legend cell align=left]
+\addplot[plotblue,thick] table[x=lambda,y=target,col sep=comma]{data/same_band_curves.csv};
+\addlegendentry{Target / free-phase PQC}
+\addplot[plotorange,thick,dashed] table[x=lambda,y=restricted,col sep=comma]{data/same_band_curves.csv};
+\addlegendentry{Restricted Fourier span}
+\addplot[black!65,densely dotted,thick] table[x=lambda,y=cheb1,col sep=comma]{data/same_band_curves.csv};
+\addlegendentry{Chebyshev $K=1$}
+\addplot[plotgreen,dashdotted,thick] table[x=lambda,y=cheb2,col sep=comma]{data/same_band_curves.csv};
+\addlegendentry{Chebyshev $K=2$}
+\addplot[only marks,mark=*,black,mark size=2.3pt]
+ table[x=lambda,y=target,col sep=comma]{data/target_nodes.csv};
+\addlegendentry{Graph eigenvalues}
+\end{axis}
+\end{tikzpicture}
+\end{document}

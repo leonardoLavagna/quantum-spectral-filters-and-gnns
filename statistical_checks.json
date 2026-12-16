@@ -1,0 +1,458 @@
+{
+  "all_checks_passed": true,
+  "configurations": 21,
+  "exact_moment_mse_z_max_abs": 1.5088698726895333,
+  "max_absolute_count_mean_z": 2.857537124589941,
+  "max_absolute_node_correlation": 0.07780610421056874,
+  "max_absolute_lag_one_correlation": 0.10321021965200396,
+  "empirical_over_exact_rms_se_range": [
+    0.8858651021550497,
+    1.1198171219674333
+  ],
+  "max_relative_rms_roundoff_against_70_digits": 8.677725205075149e-12,
+  "fresh_binomial_seed": 9071603,
+  "fresh_trials_per_configuration": 100000,
+  "fresh_binomial_max_abs_mse_z": 2.219830838191683,
+  "asymptotic_checks": [
+    {
+      "epsilon": 0.001,
+      "frobenius_asymptotic_ratio_70_digits": 0.9999997083335105
+    },
+    {
+      "epsilon": 0.0001,
+      "frobenius_asymptotic_ratio_70_digits": 0.9999999970833333
+    },
+    {
+      "epsilon": 1e-05,
+      "frobenius_asymptotic_ratio_70_digits": 0.9999999999708334
+    },
+    {
+      "epsilon": 1e-06,
+      "frobenius_asymptotic_ratio_70_digits": 0.9999999999997082
+    },
+    {
+      "epsilon": 1e-07,
+      "frobenius_asymptotic_ratio_70_digits": 0.9999999999999968
+    },
+    {
+      "epsilon": 1e-08,
+      "frobenius_asymptotic_ratio_70_digits": 1.0
+    }
+  ],
+  "ellipsoid_tangent_scope_diagnostic": [
+    {
+      "epsilon": 0.01,
+      "sigma_min_over_epsilon": 3.0549316550162504
+    },
+    {
+      "epsilon": 0.003,
+      "sigma_min_over_epsilon": 3.0550397706210415
+    },
+    {
+      "epsilon": 0.001,
+      "sigma_min_over_epsilon": 3.055049275228637
+    }
+  ],
+  "per_configuration": [
+    {
+      "epsilon": 1.0,
+      "shots": 128,
+      "mse_z_using_exact_fourth_moment": 0.7317338452745004,
+      "delta_method_se_empirical_over_exact": 1.0154017836864233,
+      "count_mean_z": [
+        -0.7339171786554026,
+        0.546805273712727,
+        1.1081095583925982
+      ],
+      "maximum_node_correlation": 0.03985260427702698,
+      "lag_one_correlations": [
+        0.037690605798616536,
+        0.057217810281699165,
+        0.029884611483172528
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 0.0,
+      "fresh_binomial_mse_z": -0.627202296781249
+    },
+    {
+      "epsilon": 1.0,
+      "shots": 1024,
+      "mse_z_using_exact_fourth_moment": -0.6235009815122263,
+      "delta_method_se_empirical_over_exact": 0.9990250603431781,
+      "count_mean_z": [
+        0.5739092979110557,
+        0.18818757179224796,
+        -1.9137163270574218
+      ],
+      "maximum_node_correlation": 0.06417154907587065,
+      "lag_one_correlations": [
+        0.0024373370259277416,
+        -0.05921838782761528,
+        -0.018678380612952423
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 2.220446049250313e-16,
+      "fresh_binomial_mse_z": -1.4418007516452656
+    },
+    {
+      "epsilon": 1.0,
+      "shots": 8192,
+      "mse_z_using_exact_fourth_moment": 0.08259966095887232,
+      "delta_method_se_empirical_over_exact": 1.039670111921601,
+      "count_mean_z": [
+        0.03619252465799801,
+        1.8169501320408987,
+        2.857537124589941
+      ],
+      "maximum_node_correlation": 0.03466215694304099,
+      "lag_one_correlations": [
+        -0.028063157671710005,
+        -0.03322838596950566,
+        -0.031332792555124
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 0.0,
+      "fresh_binomial_mse_z": -0.5569651104264045
+    },
+    {
+      "epsilon": 0.31622776601683794,
+      "shots": 128,
+      "mse_z_using_exact_fourth_moment": -0.9106154743123821,
+      "delta_method_se_empirical_over_exact": 0.9709246843741494,
+      "count_mean_z": [
+        -0.09355595247139395,
+        -0.765539955257125,
+        -1.5561093702991748
+      ],
+      "maximum_node_correlation": 0.05977194812388037,
+      "lag_one_correlations": [
+        -0.025122679268094503,
+        -0.029894750498266426,
+        0.002345260697419908
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 5.551115123125783e-16,
+      "fresh_binomial_mse_z": -1.4277944506307616
+    },
+    {
+      "epsilon": 0.31622776601683794,
+      "shots": 1024,
+      "mse_z_using_exact_fourth_moment": -0.9244147879440691,
+      "delta_method_se_empirical_over_exact": 0.9615821884580252,
+      "count_mean_z": [
+        -1.3183632280481996,
+        1.683558031745143,
+        0.03725298331108589
+      ],
+      "maximum_node_correlation": 0.05343203472238185,
+      "lag_one_correlations": [
+        -0.026422764596223804,
+        -0.00507163927413269,
+        0.022474298995675657
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 3.3306690738754696e-16,
+      "fresh_binomial_mse_z": -0.29974065032470043
+    },
+    {
+      "epsilon": 0.31622776601683794,
+      "shots": 8192,
+      "mse_z_using_exact_fourth_moment": -0.2171405156155074,
+      "delta_method_se_empirical_over_exact": 1.0098733211430775,
+      "count_mean_z": [
+        -1.1101331271528956,
+        -2.095380260648502,
+        -0.5310410306343238
+      ],
+      "maximum_node_correlation": 0.04036983401833612,
+      "lag_one_correlations": [
+        0.0074074375627732865,
+        -0.02336143267868715,
+        -0.002041672131823119
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 5.551115123125783e-16,
+      "fresh_binomial_mse_z": 0.8580978921874279
+    },
+    {
+      "epsilon": 0.1,
+      "shots": 128,
+      "mse_z_using_exact_fourth_moment": 0.6724100782550828,
+      "delta_method_se_empirical_over_exact": 0.9913324400633978,
+      "count_mean_z": [
+        0.1673319544925072,
+        1.4638657951615541,
+        0.8788444280304194
+      ],
+      "maximum_node_correlation": 0.03219577776194933,
+      "lag_one_correlations": [
+        -0.04553190666637339,
+        0.026957556279898376,
+        -0.005941941513284399
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 4.884981308350689e-15,
+      "fresh_binomial_mse_z": 0.9410644772492367
+    },
+    {
+      "epsilon": 0.1,
+      "shots": 1024,
+      "mse_z_using_exact_fourth_moment": 0.5294704335718559,
+      "delta_method_se_empirical_over_exact": 1.0270235506075984,
+      "count_mean_z": [
+        -1.9416671767761438,
+        -1.0528301557200233,
+        0.11551536252363444
+      ],
+      "maximum_node_correlation": 0.0623984463040457,
+      "lag_one_correlations": [
+        -0.022618493515429668,
+        0.03322591484130465,
+        -0.00032899452746274063
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 4.773959005888173e-15,
+      "fresh_binomial_mse_z": 0.34073802654635155
+    },
+    {
+      "epsilon": 0.1,
+      "shots": 8192,
+      "mse_z_using_exact_fourth_moment": -0.8260050686473093,
+      "delta_method_se_empirical_over_exact": 1.000990627798366,
+      "count_mean_z": [
+        -1.1466969625979524,
+        0.2694105020961925,
+        0.11426125439403041
+      ],
+      "maximum_node_correlation": 0.01541288942624621,
+      "lag_one_correlations": [
+        0.025747885904830358,
+        -0.0318801666274373,
+        0.03846445910971828
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 4.884981308350689e-15,
+      "fresh_binomial_mse_z": 0.7807163144498491
+    },
+    {
+      "epsilon": 0.03162277660168379,
+      "shots": 128,
+      "mse_z_using_exact_fourth_moment": -0.21220108849894684,
+      "delta_method_se_empirical_over_exact": 0.8858651021550497,
+      "count_mean_z": [
+        -1.1292018861765398,
+        -0.33072677698403136,
+        0.05665223638664719
+      ],
+      "maximum_node_correlation": 0.03596694204730672,
+      "lag_one_correlations": [
+        0.005434672656886645,
+        -0.02996871533269608,
+        -0.006300624714136928
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 5.773159728050814e-14,
+      "fresh_binomial_mse_z": 0.0911167588047997
+    },
+    {
+      "epsilon": 0.03162277660168379,
+      "shots": 1024,
+      "mse_z_using_exact_fourth_moment": -0.048604574758762335,
+      "delta_method_se_empirical_over_exact": 0.9727313672173213,
+      "count_mean_z": [
+        -0.45468197173899233,
+        1.1524918870891083,
+        1.362123259979523
+      ],
+      "maximum_node_correlation": 0.033371356312892814,
+      "lag_one_correlations": [
+        -0.004922443567706999,
+        -0.016291865194527265,
+        -0.031396947785925354
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 5.773159728050814e-14,
+      "fresh_binomial_mse_z": -0.4912364654545016
+    },
+    {
+      "epsilon": 0.03162277660168379,
+      "shots": 8192,
+      "mse_z_using_exact_fourth_moment": 1.5088698726895333,
+      "delta_method_se_empirical_over_exact": 0.9857347299963207,
+      "count_mean_z": [
+        -0.9866066560525683,
+        0.718058645132308,
+        1.1064258702717658
+      ],
+      "maximum_node_correlation": 0.03764917584758609,
+      "lag_one_correlations": [
+        -0.019698233163082664,
+        0.003107738525346639,
+        0.009828354691639021
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 5.773159728050814e-14,
+      "fresh_binomial_mse_z": -0.04532883637005768
+    },
+    {
+      "epsilon": 0.01,
+      "shots": 128,
+      "mse_z_using_exact_fourth_moment": 0.40842398321265644,
+      "delta_method_se_empirical_over_exact": 0.9911596418207234,
+      "count_mean_z": [
+        1.677319537222928,
+        1.4164316302590267,
+        -0.19632997642679526
+      ],
+      "maximum_node_correlation": 0.015930559563226244,
+      "lag_one_correlations": [
+        0.004755037920698364,
+        -0.001156528463715549,
+        -0.02363115331776054
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 7.318590178329032e-13,
+      "fresh_binomial_mse_z": -0.4535900610370611
+    },
+    {
+      "epsilon": 0.01,
+      "shots": 1024,
+      "mse_z_using_exact_fourth_moment": -0.2799671127764031,
+      "delta_method_se_empirical_over_exact": 0.9267704378173771,
+      "count_mean_z": [
+        0.4928518337266985,
+        0.716458631476474,
+        -0.7705265735606774
+      ],
+      "maximum_node_correlation": 0.021934172584720156,
+      "lag_one_correlations": [
+        -0.02619248012634339,
+        -0.039610934053037304,
+        -0.010206333534020414
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 7.318590178329032e-13,
+      "fresh_binomial_mse_z": 0.26840516650026824
+    },
+    {
+      "epsilon": 0.01,
+      "shots": 8192,
+      "mse_z_using_exact_fourth_moment": 0.443196613029584,
+      "delta_method_se_empirical_over_exact": 1.0245384301516667,
+      "count_mean_z": [
+        -0.03693514623301467,
+        1.3623727183916583,
+        -0.4154202536842306
+      ],
+      "maximum_node_correlation": 0.01065188045045816,
+      "lag_one_correlations": [
+        0.10321021965200396,
+        0.006792555745089685,
+        0.05599700446994748
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 7.318590178329032e-13,
+      "fresh_binomial_mse_z": 0.23076064354074766
+    },
+    {
+      "epsilon": 0.0031622776601683794,
+      "shots": 128,
+      "mse_z_using_exact_fourth_moment": 0.09544509980790251,
+      "delta_method_se_empirical_over_exact": 1.0722043833440371,
+      "count_mean_z": [
+        1.1239209466935154,
+        0.1831433427934246,
+        0.025029459784924754
+      ],
+      "maximum_node_correlation": 0.051985009633528256,
+      "lag_one_correlations": [
+        -0.014565914699450806,
+        0.0002484065505295173,
+        -0.0008830097590991325
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 2.1025403640351215e-12,
+      "fresh_binomial_mse_z": 0.70163021679218
+    },
+    {
+      "epsilon": 0.0031622776601683794,
+      "shots": 1024,
+      "mse_z_using_exact_fourth_moment": -0.7884340879980035,
+      "delta_method_se_empirical_over_exact": 0.9705696786093497,
+      "count_mean_z": [
+        -1.3043878031888385,
+        0.7080733765610481,
+        -1.4916584963044663
+      ],
+      "maximum_node_correlation": 0.04158189236269391,
+      "lag_one_correlations": [
+        0.04247392357696688,
+        -0.010242106382485187,
+        -0.043746429557533266
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 2.1025403640351215e-12,
+      "fresh_binomial_mse_z": -2.219830838191683
+    },
+    {
+      "epsilon": 0.0031622776601683794,
+      "shots": 8192,
+      "mse_z_using_exact_fourth_moment": 1.3672114666622197,
+      "delta_method_se_empirical_over_exact": 1.0143235626119906,
+      "count_mean_z": [
+        -0.522147124715086,
+        -0.05077011099637356,
+        2.015580697570247
+      ],
+      "maximum_node_correlation": 0.0711772024847299,
+      "lag_one_correlations": [
+        -0.007514696775509164,
+        -0.020676871483022996,
+        0.02504923017438851
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 2.1025403640351215e-12,
+      "fresh_binomial_mse_z": -0.28378378816788113
+    },
+    {
+      "epsilon": 0.001,
+      "shots": 128,
+      "mse_z_using_exact_fourth_moment": -0.004682565614753485,
+      "delta_method_se_empirical_over_exact": 0.9788896615026526,
+      "count_mean_z": [
+        0.24638889599675712,
+        0.4677483322084771,
+        0.5388995795622683
+      ],
+      "maximum_node_correlation": 0.07780610421056874,
+      "lag_one_correlations": [
+        -0.0030536408706389644,
+        -0.030742269438505967,
+        0.010950804575414669
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 8.677725205075149e-12,
+      "fresh_binomial_mse_z": -0.9322282238212637
+    },
+    {
+      "epsilon": 0.001,
+      "shots": 1024,
+      "mse_z_using_exact_fourth_moment": 0.6390827539978146,
+      "delta_method_se_empirical_over_exact": 1.1198171219674333,
+      "count_mean_z": [
+        1.1021803575952818,
+        1.334172410260801,
+        0.599065062657969
+      ],
+      "maximum_node_correlation": 0.016546447473345112,
+      "lag_one_correlations": [
+        0.03125534520393086,
+        0.022668822182882943,
+        0.042168705166626325
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 8.677725205075149e-12,
+      "fresh_binomial_mse_z": 1.4501413881978764
+    },
+    {
+      "epsilon": 0.001,
+      "shots": 8192,
+      "mse_z_using_exact_fourth_moment": -0.6516465981169224,
+      "delta_method_se_empirical_over_exact": 0.9858257217964361,
+      "count_mean_z": [
+        -0.14267380549486608,
+        0.37811379666415695,
+        -0.6259093604389294
+      ],
+      "maximum_node_correlation": 0.035369360476999644,
+      "lag_one_correlations": [
+        0.02857408287972771,
+        0.0060502690246576375,
+        -0.006016977303562933
+      ],
+      "theory_rms_relative_error_against_70_digit_decimal": 8.677725205075149e-12,
+      "fresh_binomial_mse_z": 0.4821268456091561
+    }
+  ],
+  "scope": "Audit-only checks. Empirical correlations are diagnostics, not a proof of independence. The tangent calculation is a local linear model, not an experiment with a globally constrained estimator."
+}

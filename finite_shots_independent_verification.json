@@ -1,0 +1,13 @@
+{
+  "all_checks_passed": true,
+  "configurations": 21,
+  "trials": 21000,
+  "distinct_sampling_seeds_verified": 63,
+  "max_relative_summary_discrepancy_svd_vs_solve": 5.363665067648071e-11,
+  "max_covariance_identity_relative_error": 9.179687239578298e-16,
+  "max_samplewise_bound_ratio": 0.9999935895806457,
+  "rms_asymptotic_ratio_at_epsilon_1e-3": 0.9999997082886112,
+  "qiskit_replay_byte_identical": true,
+  "replayed_files": 13,
+  "scope": "Recomputation from saved counts and independent matrix identities; optional exact replay in the pinned environment."
+}

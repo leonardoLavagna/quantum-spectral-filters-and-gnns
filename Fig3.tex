@@ -1,0 +1,69 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,bm,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots,fillbetween}
+\setlength{\textwidth}{31pc}
+\setlength{\linewidth}{31pc}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Acal}{\mathcal A}
+\newcommand{\Ccal}{\mathcal C}
+\newcommand{\Rcal}{\mathcal R}
+\newcommand{\Bcal}{\mathcal B}
+\newcommand{\Scal}{\mathcal S}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\range}{\operatorname{range}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\orth}{\operatorname{orth}}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\vect}[1]{\bm{#1}}
+\newcommand{\transpose}{\mathsf T}
+\newcommand{\adjoint}{\dagger}
+\newcommand{\eps}{\varepsilon}
+\definecolor{plotblue}{HTML}{245D9C}
+\definecolor{plotorange}{HTML}{BB5C20}
+\definecolor{plotgreen}{HTML}{327F61}
+\pgfplotsset{every axis/.append style={
+  tick label style={font=\small},label style={font=\small},
+  legend style={font=\small,draw=none,fill=white},
+  axis line style={black!60},grid=major,grid style={black!10},
+  line width=.7pt}}
+
+
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.7cm},
+ width=.43\linewidth,height=6cm,xmode=log,
+ xlabel={Graph scale $\eps$},xmin=.001,xmax=1]
+\nextgroupplot[title={(a)},title style={at={(axis description cs:0,1.02)},anchor=south west,font=\small\sffamily},ymode=log,ylabel={RMS coefficient error},legend pos=north east]
+\addplot[plotblue,thick] table[x=epsilon,y=rms_N128,col sep=comma]{data/finite_shots_theory.csv};
+\addlegendentry{$N=128$}
+\addplot[plotorange,thick,dashed] table[x=epsilon,y=rms_N1024,col sep=comma]{data/finite_shots_theory.csv};
+\addlegendentry{$N=1024$}
+\addplot[plotgreen,thick,dashdotted] table[x=epsilon,y=rms_N8192,col sep=comma]{data/finite_shots_theory.csv};
+\addlegendentry{$N=8192$}
+\addplot[only marks,mark=*,mark size=1.6pt,plotblue,forget plot]
+ table[x=epsilon,y=rms,col sep=comma]{data/finite_shots_N128.csv};
+\addplot[only marks,mark=square*,mark size=1.6pt,plotorange,forget plot]
+ table[x=epsilon,y=rms,col sep=comma]{data/finite_shots_N1024.csv};
+\addplot[only marks,mark=triangle*,mark size=1.9pt,plotgreen,forget plot]
+ table[x=epsilon,y=rms,col sep=comma]{data/finite_shots_N8192.csv};
+\nextgroupplot[title={(b)},title style={at={(axis description cs:0,1.02)},anchor=south west,font=\small\sffamily},ylabel={$\norm{\widehat{\vect\beta}-\vect\beta_*}_2/R_N(\eps)$},
+ ymin=0,ymax=2.5,legend pos=north east]
+\addplot[name path=shotlower,draw=none,forget plot]
+ table[x=epsilon,y=normalized_p05,col sep=comma]{data/finite_shots_N1024.csv};
+\addplot[name path=shotupper,draw=none,forget plot]
+ table[x=epsilon,y=normalized_p95,col sep=comma]{data/finite_shots_N1024.csv};
+\addplot[fill=plotblue!18,draw=none] fill between[of=shotlower and shotupper];
+\addlegendentry{5th--95th percentiles}
+\addplot[plotblue,thick,mark=*,mark size=1.6pt]
+ table[x=epsilon,y=normalized_median,col sep=comma]{data/finite_shots_N1024.csv};
+\addlegendentry{Median}
+\end{groupplot}
+\end{tikzpicture}
+\end{document}

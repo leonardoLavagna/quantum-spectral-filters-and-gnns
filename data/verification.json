@@ -1,0 +1,21 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "seed": 20261204,
+  "relative_rank_threshold": 1e-12,
+  "response_perturbation_norm": 1e-08,
+  "checks": {
+    "grouped_path_formula_max_abs_error": 4.996485455209446e-16,
+    "one_qubit_formula_max_abs_error": 4.440892098500626e-16,
+    "coefficient_extraction_max_abs_error": 2.220446049250313e-16,
+    "recovery_bound_max_relative_discrepancy": 1.0101634306813878e-08,
+    "compression_determinant_max_relative_error": 4.1811887285803095e-11,
+    "sigma_min_asymptotic_relative_error_at_1e-3": 3.146707190371245e-07,
+    "kappa_asymptotic_relative_error_at_1e-3": 8.331887401125115e-07,
+    "state_mixing_response_scaling_max_abs_error": 1.3224920153810603e-16,
+    "basis_witness_max_abs_error": 1.3322676295501878e-15,
+    "transfer_counterexample_ellipsoid_value": 0.020000000000000004
+  },
+  "all_checks_passed": true,
+  "scope": "Deterministic statevector and linear-algebra demonstrations; no shot noise or training benchmark."
+}

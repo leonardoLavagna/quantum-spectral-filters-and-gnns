@@ -1,0 +1,5 @@
+model,dimension,rank,relative_residual
+Restricted Fourier span,2,2,0.7392167757957971
+Full Fourier span,3,3,3.9308169632455604e-16
+Chebyshev K=1,2,2,0.7465367943132879
+Chebyshev K=2,3,3,3.593088890915768e-16

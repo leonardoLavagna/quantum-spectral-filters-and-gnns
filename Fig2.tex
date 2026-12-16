@@ -1,0 +1,53 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,bm,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots,fillbetween}
+\setlength{\textwidth}{31pc}
+\setlength{\linewidth}{31pc}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Acal}{\mathcal A}
+\newcommand{\Ccal}{\mathcal C}
+\newcommand{\Rcal}{\mathcal R}
+\newcommand{\Bcal}{\mathcal B}
+\newcommand{\Scal}{\mathcal S}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\range}{\operatorname{range}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\orth}{\operatorname{orth}}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\vect}[1]{\bm{#1}}
+\newcommand{\transpose}{\mathsf T}
+\newcommand{\adjoint}{\dagger}
+\newcommand{\eps}{\varepsilon}
+\definecolor{plotblue}{HTML}{245D9C}
+\definecolor{plotorange}{HTML}{BB5C20}
+\definecolor{plotgreen}{HTML}{327F61}
+\pgfplotsset{every axis/.append style={
+  tick label style={font=\small},label style={font=\small},
+  legend style={font=\small,draw=none,fill=white},
+  axis line style={black!60},grid=major,grid style={black!10},
+  line width=.7pt}}
+
+
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.6cm},
+ width=.43\linewidth,height=5.8cm,xmode=log,ymode=log,
+ xlabel={Graph scale $\eps$},xmin=.001,xmax=1]
+\nextgroupplot[title={(a)},title style={at={(axis description cs:0,1.02)},anchor=south west,font=\small\sffamily},ylabel={$\kappa_2(E_\eps)$}]
+\addplot[plotblue,thick] table[x=epsilon,y=kappa,col sep=comma]{data/conditioning.csv};
+\nextgroupplot[title={(b)},title style={at={(axis description cs:0,1.02)},anchor=south west,font=\small\sffamily},ylabel={Coefficient error},legend pos=north east]
+\addplot[plotorange,thick] table[x=epsilon,y=bound,col sep=comma]{data/conditioning.csv};
+\addlegendentry{$10^{-8}/\sigma_{\min}$}
+\addplot[only marks,mark=o,mark size=1.7pt,plotblue,each nth point=5]
+ table[x=epsilon,y=recovery_error,col sep=comma]{data/conditioning.csv};
+\addlegendentry{Recovered error}
+\end{groupplot}
+\end{tikzpicture}
+\end{document}

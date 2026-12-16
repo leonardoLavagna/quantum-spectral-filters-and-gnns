@@ -1,0 +1,8 @@
+# Tested with Python 3.12.14. Pinned environment for the Qiskit experiments.
+numpy==2.3.5
+qiskit==2.6.3
+scipy==1.18.1
+rustworkx==0.18.1
+dill==0.4.1
+stevedore==5.10.0
+typing_extensions==4.16.0

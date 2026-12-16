@@ -1,0 +1,5 @@
+check,objects,max_abs_error
+One-qubit responses,320,5.551115123125783e-16
+Fourier coefficient vectors,64,3.3306690738754696e-16
+Grouped-path responses,84,5.885315290687853e-16
+Repeated-encoding responses,682,1.7208456881689926e-15

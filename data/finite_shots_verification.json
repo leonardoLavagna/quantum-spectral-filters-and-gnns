@@ -1,0 +1,296 @@
+{
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "qiskit": "2.6.3",
+    "dependencies": {
+      "scipy": "1.18.1",
+      "rustworkx": "0.18.1",
+      "dill": "0.4.1",
+      "stevedore": "5.10.0",
+      "typing-extensions": "4.16.0"
+    }
+  },
+  "seed": 621904,
+  "repetitions_per_configuration": 1000,
+  "shots_per_eigenvalue": [
+    128,
+    1024,
+    8192
+  ],
+  "graph_scales": [
+    1.0,
+    0.31622776601683794,
+    0.1,
+    0.03162277660168379,
+    0.01,
+    0.0031622776601683794,
+    0.001
+  ],
+  "configuration_count": 21,
+  "coefficient_recovery_trials": 21000,
+  "sampled_bit_count": 196224000,
+  "sampling_api": "qiskit.quantum_info.Statevector.sample_memory",
+  "stream_policy": "Distinct SeedSequence(621904, spawn_key=(scale_index, shots, node)) uint64 seed; disjoint N-shot blocks for replicates.",
+  "independent_seed_count": 63,
+  "ideal_response_max_abs_error": 2.220446049250313e-16,
+  "max_abs_rms_mc_z": 1.505719809199522,
+  "max_relative_rms_discrepancy": 0.033188107019190616,
+  "max_samplewise_bound_ratio": 0.9999935896342215,
+  "diagnostics": [
+    {
+      "epsilon": 1.0,
+      "shots": 128,
+      "rms_deviation_in_mc_standard_errors": 0.7161029836396854,
+      "coefficient_mean_z": [
+        0.15071362917317982,
+        -1.2404577895909075,
+        0.6668450513812293
+      ],
+      "covariance_relative_frobenius_error": 0.034675636413680495,
+      "max_node_correlation": 0.03985260427702698
+    },
+    {
+      "epsilon": 1.0,
+      "shots": 1024,
+      "rms_deviation_in_mc_standard_errors": -0.6275264962889199,
+      "coefficient_mean_z": [
+        -0.894234859828682,
+        1.8470226590022545,
+        0.14731907199922487
+      ],
+      "covariance_relative_frobenius_error": 0.03952406379912665,
+      "max_node_correlation": 0.06417154907587065
+    },
+    {
+      "epsilon": 1.0,
+      "shots": 8192,
+      "rms_deviation_in_mc_standard_errors": 0.07939104822351295,
+      "coefficient_mean_z": [
+        1.749138605927568,
+        -1.9230724247330218,
+        0.8803464364206519
+      ],
+      "covariance_relative_frobenius_error": 0.03173428101673403,
+      "max_node_correlation": 0.03466215694304099
+    },
+    {
+      "epsilon": 0.31622776601683794,
+      "shots": 128,
+      "rms_deviation_in_mc_standard_errors": -0.9475937994986781,
+      "coefficient_mean_z": [
+        0.07879599592010324,
+        -0.09085907321372347,
+        -0.3722958854412327
+      ],
+      "covariance_relative_frobenius_error": 0.04042823075855204,
+      "max_node_correlation": 0.05977194812388037
+    },
+    {
+      "epsilon": 0.31622776601683794,
+      "shots": 1024,
+      "rms_deviation_in_mc_standard_errors": -0.971436752724026,
+      "coefficient_mean_z": [
+        -2.0304512880176198,
+        2.009135668884292,
+        2.122993097429194
+      ],
+      "covariance_relative_frobenius_error": 0.04488819134948131,
+      "max_node_correlation": 0.05343203472238185
+    },
+    {
+      "epsilon": 0.31622776601683794,
+      "shots": 8192,
+      "rms_deviation_in_mc_standard_errors": -0.2155390929749721,
+      "coefficient_mean_z": [
+        0.8379266287063405,
+        -0.9764722011517393,
+        -0.7877201920324609
+      ],
+      "covariance_relative_frobenius_error": 0.00974263120252323,
+      "max_node_correlation": 0.04036983401833612
+    },
+    {
+      "epsilon": 0.1,
+      "shots": 128,
+      "rms_deviation_in_mc_standard_errors": 0.6732579415359291,
+      "coefficient_mean_z": [
+        -0.8426217066117595,
+        0.8476237793764426,
+        0.9067285385830476
+      ],
+      "covariance_relative_frobenius_error": 0.03050439234390827,
+      "max_node_correlation": 0.03219577776194933
+    },
+    {
+      "epsilon": 0.1,
+      "shots": 1024,
+      "rms_deviation_in_mc_standard_errors": 0.5125232151737705,
+      "coefficient_mean_z": [
+        -0.1705815722909509,
+        0.15559289843317195,
+        0.49081007978336144
+      ],
+      "covariance_relative_frobenius_error": 0.024686600101020587,
+      "max_node_correlation": 0.0623984463040457
+    },
+    {
+      "epsilon": 0.1,
+      "shots": 8192,
+      "rms_deviation_in_mc_standard_errors": -0.8329488467181828,
+      "coefficient_mean_z": [
+        -0.8004460829270348,
+        0.7946223846079649,
+        0.9500294072769548
+      ],
+      "covariance_relative_frobenius_error": 0.0366270720416555,
+      "max_node_correlation": 0.01541288942624621
+    },
+    {
+      "epsilon": 0.03162277660168379,
+      "shots": 128,
+      "rms_deviation_in_mc_standard_errors": -0.24011319760955005,
+      "coefficient_mean_z": [
+        -0.32364669534422275,
+        0.32287924389851586,
+        0.49654886807756904
+      ],
+      "covariance_relative_frobenius_error": 0.0086266798971289,
+      "max_node_correlation": 0.03596694204730672
+    },
+    {
+      "epsilon": 0.03162277660168379,
+      "shots": 1024,
+      "rms_deviation_in_mc_standard_errors": -0.04999429736725692,
+      "coefficient_mean_z": [
+        -0.802493226560404,
+        0.8024725623670574,
+        1.0466692085711007
+      ],
+      "covariance_relative_frobenius_error": 0.0018322657797281412,
+      "max_node_correlation": 0.033371356312892814
+    },
+    {
+      "epsilon": 0.03162277660168379,
+      "shots": 8192,
+      "rms_deviation_in_mc_standard_errors": 1.505719809199522,
+      "coefficient_mean_z": [
+        -0.807162218613467,
+        0.806716636864058,
+        1.0964108612256505
+      ],
+      "covariance_relative_frobenius_error": 0.067896877272048,
+      "max_node_correlation": 0.03764917584758609
+    },
+    {
+      "epsilon": 0.01,
+      "shots": 128,
+      "rms_deviation_in_mc_standard_errors": 0.4101985666098974,
+      "coefficient_mean_z": [
+        -0.29150077679255976,
+        0.29164776926319713,
+        -0.039246581590771906
+      ],
+      "covariance_relative_frobenius_error": 0.019235272401489433,
+      "max_node_correlation": 0.015930559563226244
+    },
+    {
+      "epsilon": 0.01,
+      "shots": 1024,
+      "rms_deviation_in_mc_standard_errors": -0.30304072723017234,
+      "coefficient_mean_z": [
+        -0.5169246457225471,
+        0.5169863218556835,
+        0.2711182506721279
+      ],
+      "covariance_relative_frobenius_error": 0.011802927277406167,
+      "max_node_correlation": 0.021934172584720156
+    },
+    {
+      "epsilon": 0.01,
+      "shots": 8192,
+      "rms_deviation_in_mc_standard_errors": 0.43045918365121333,
+      "coefficient_mean_z": [
+        -1.2230723492591271,
+        1.2231218100632057,
+        1.0735970562603019
+      ],
+      "covariance_relative_frobenius_error": 0.01934461351676447,
+      "max_node_correlation": 0.01065188045045816
+    },
+    {
+      "epsilon": 0.0031622776601683794,
+      "shots": 128,
+      "rms_deviation_in_mc_standard_errors": 0.08892266246070953,
+      "coefficient_mean_z": [
+        0.46061262901027467,
+        -0.4606055915772408,
+        -0.6097884584257199
+      ],
+      "covariance_relative_frobenius_error": 0.00506975696886544,
+      "max_node_correlation": 0.051985009633528256
+    },
+    {
+      "epsilon": 0.0031622776601683794,
+      "shots": 1024,
+      "rms_deviation_in_mc_standard_errors": -0.8196332250677293,
+      "coefficient_mean_z": [
+        -1.6636144009762786,
+        1.6636110723469273,
+        1.5144714708928522
+      ],
+      "covariance_relative_frobenius_error": 0.03707315193504761,
+      "max_node_correlation": 0.04158189236269391
+    },
+    {
+      "epsilon": 0.0031622776601683794,
+      "shots": 8192,
+      "rms_deviation_in_mc_standard_errors": 1.3279069774966603,
+      "coefficient_mean_z": [
+        0.30029772684056066,
+        -0.3003032003764152,
+        0.14107774906369738
+      ],
+      "covariance_relative_frobenius_error": 0.06211733751590694,
+      "max_node_correlation": 0.0711772024847299
+    },
+    {
+      "epsilon": 0.001,
+      "shots": 128,
+      "rms_deviation_in_mc_standard_errors": -0.004783798877291264,
+      "coefficient_mean_z": [
+        -0.09930529004221439,
+        0.09930553015247236,
+        0.14067016755299874
+      ],
+      "covariance_relative_frobenius_error": 0.0007814222713662338,
+      "max_node_correlation": 0.07780610421056874
+    },
+    {
+      "epsilon": 0.001,
+      "shots": 1024,
+      "rms_deviation_in_mc_standard_errors": 0.5666813087965599,
+      "coefficient_mean_z": [
+        -0.320469859627756,
+        0.320470880683284,
+        0.21443634269355136
+      ],
+      "covariance_relative_frobenius_error": 0.02951444021394684,
+      "max_node_correlation": 0.016546447473345112
+    },
+    {
+      "epsilon": 0.001,
+      "shots": 8192,
+      "rms_deviation_in_mc_standard_errors": -0.6659035715539855,
+      "coefficient_mean_z": [
+        -0.5467092628848568,
+        0.5467093827954039,
+        0.4278990970583573
+      ],
+      "covariance_relative_frobenius_error": 0.02847077017230486,
+      "max_node_correlation": 0.035369360476999644
+    }
+  ],
+  "all_checks_passed": true,
+  "scope": "Ideal projective Z measurements only; no gate/readout noise or hardware execution. Unregularized three-coefficient recovery, without an ellipsoid constraint or constant-response prior. MC s.e. describes uncertainty of the estimated RMS, not the distribution of individual errors."
+}

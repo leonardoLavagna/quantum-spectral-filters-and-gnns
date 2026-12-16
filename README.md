@@ -1,7 +1,5 @@
 # Spectral Span Analysis of Parameterized Quantum Graph Filters
 
-**Leonardo Lavagna, Michele Grossi, Sofia Vallecorsa and Massimo Panella**
-
 This repository accompanies the manuscript *Spectral Span Analysis of Parameterized Quantum Graph Filters*. It contains the experiments, measurement counts and figure sources of Online Resource 1, together with two additional scripts for checking the results.
 
 How much do we gain by encoding the same eigenvalue several times in a quantum circuit? On a path with nine vertices, a single qubit with arbitrary trainable rotations needs four encodings to span the nine-dimensional space of Laplacian responses. Restricting the rotations to the $y$ axis doubles that number, even though the same Fourier frequencies are available at each depth. Here, spanning the space means that we can produce any prescribed response by taking linear combinations of filters. Whether a single circuit can realize that response depends on the relations among its coefficients.
